@@ -90,7 +90,9 @@ $db_user = (string)(getenv('DB_USERNAME') ?: (getenv('DB_USER') ?: $default_db_u
 $db_pass = (string)(getenv('DB_PASS') ?: (getenv('DB_PASS') ?: $default_db_pass));
 
 // Create connection
-$dbc = mysqli_connect($db_host, $db_user, $db_pass, $db_name, $db_port);
+$dbc =  mysqli_init();
+
+mysqli_real_connect($db_host, $db_user, $db_pass, $db_name, $db_port, null, MYSQLI_CLIENT_SSL);
 
 // Check connection
 if (!$dbc) {
