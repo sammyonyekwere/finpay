@@ -87,7 +87,7 @@ $db_port = (int)(getenv('DB_PORT') ?: $default_db_port);
 
 // Support both DB_USERNAME/DB_PASSWORD and DB_USER/DB_PASS naming.
 $db_user = (string)(getenv('DB_USERNAME') ?: (getenv('DB_USER') ?: $default_db_user));
-$db_pass = (string)(getenv('DB_PASSWORD') ?: (getenv('DB_PASS') ?: $default_db_pass));
+$db_pass = (string)(getenv('DB_PASS') ?: (getenv('DB_PASS') ?: $default_db_pass));
 
 // Create connection
 $dbc = mysqli_connect($db_host, $db_user, $db_pass, $db_name, $db_port);
