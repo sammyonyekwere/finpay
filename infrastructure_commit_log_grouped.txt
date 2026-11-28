@@ -1,0 +1,79 @@
+=== 2026-03-30 ===
+5a74036 | khalidrehman3174 | Update main.yaml
+c494b28 | khalidrehman3174 | Update main.yaml
+03afc25 | khalidrehman3174 | Update main.yaml
+ed1f11d | khalidrehman3174 | Update main.yaml
+541f15d | khalidrehman3174 | Create main.yaml
+cae6682 | khalidrehman3174 | Delete .github/workflows/deploy-app.yml
+9716fd2 | khalidrehman3174 | Delete template.yml
+d6a9d45 | khalidrehman3174 | Delete buildspec.yml
+d987b15 | khalidrehman3174 | Add buildspec for CodePipeline
+a17a6f6 | khalidrehman3174 | Add CloudFormation template
+8433b26 | khalidrehman3174 | Fresh application pipeline
+840d90c | khalidrehman3174 | Remove all old files
+737c129 | khalidrehman3174 | Fresh FinPay infrastructure - clean working stack
+5245264 | khalidrehman3174 | Remove all old files
+862ce4a | khalidrehman3174 | Add FinPay infrastructure template and pipeline
+538519c | khalidrehman3174 | fix: correct parameter overrides in all pipeline files
+0d6a413 | khalidrehman3174 | fix: rewrite all pipeline files with clean buildspec
+0f70593 | khalidrehman3174 | fix: clean buildspec in remaining pipeline files
+02d91c6 | khalidrehman3174 | fix: correct buildspec YAML indentation in all pipelines
+26aaa35 | khalidrehman3174 | fix: remove cfn-lint from all pipeline validate stages
+71e4648 | khalidrehman3174 | Update deploy-pipeline.yml
+34c651e | khalidrehman3174 | Update vpc-pipeline.yml
+49e9109 | khalidrehman3174 | Update vpc-pipeline.yml
+0e90b84 | khalidrehman3174 | Update deploy-pipeline.yml
+083976f | khalidrehman3174 | Update deploy-pipeline.yml
+445cd77 | khalidrehman3174 | Update vpc-pipeline.yml
+ea7b790 | khalidrehman3174 | Add files via upload
+73fd853 | khalidrehman3174 | Update app-pipeline.yml
+3447abf | khalidrehman3174 | Delete pipeline/infra-pipeline.yml
+6d94454 | khalidrehman3174 | Update ecs-cluster.yml
+05b7a31 | khalidrehman3174 | Update vpc.yml
+
+=== 2026-03-26 ===
+e8faf19 | khalidrehman3174 | Update ecs-cluster.yml
+4dee485 | khalidrehman3174 | Update ecs-cluster.yml
+85e2bee | khalidrehman3174 | Update deploy-pipeline.yml
+11267e9 | khalidrehman3174 | Update deploy-pipeline.yml
+406cc21 | khalidrehman3174 | Update infra-pipeline.yml
+4d383bd | khalidrehman3174 | Update rds.yml
+0668c90 | khalidrehman3174 | Update rds.yml
+1916047 | khalidrehman3174 | Update ecs-cluster.yml
+
+=== 2026-03-25 ===
+5276747 | khalidrehman3174 | Update ecs-cluster.yml
+e9a6302 | khalidrehman3174 | Update ecs-cluster.yml
+245e9d4 | khalidrehman3174 | Update ecs-cluster.yml
+e615c5c | khalidrehman3174 | Update vpc.yml
+a79681e | khalidrehman3174 | Update infra-pipeline.yml
+84a5f57 | khalidrehman3174 | Update vpc.yml
+bffe397 | khalidrehman3174 | Create deploy-pipeline.yml
+fd2f95d | khalidrehman3174 | refactor: Simplify app pipeline to single PHP service, point to SWE7303-Application repo
+4b82ea1 | khalidrehman3174 | feat: Add CloudFront WAF stack
+9128b86 | khalidrehman3174 | feat: Add CloudFront WAF stack
+fd8c5a9 | khalidrehman3174 | feat: Add CloudWatch monitoring stack
+cc05cb7 | khalidrehman3174 | feat: Add Application CodePipeline CI/CD stacks
+4ed8295 | khalidrehman3174 | feat: Add infrastructure CodePipeline CI/CD stacks
+8ca73b7 | khalidrehman3174 | refactor: Extract ALB into standalone stack, import ALB outputs into ECS cluster
+6dea386 | khalidrehman3174 | feat: Add Alb.yml
+0de20a8 | khalidrehman3174 | feat: Add ECR repositories stack with lifecycle policies and image scanning
+59f362a | khalidrehman3174 | feat: Add RDS MySQL and ElastiCache Redis data tier stack
+4a68f8d | khalidrehman3174 | feat: Add ECS Fargate cluster stack with ALB, task definitions, services, and auto-scaling
+
+=== 2026-03-17 ===
+7e691bb | khalidrehman3174 | feat: Add VPC stack with subnets, security groups and VPC endpoints
+06ef911 | khalidrehman3174 | Create cloudwatch.yml
+c44ae98 | khalidrehman3174 | Create infra-pipeline.yml
+65e1e74 | khalidrehman3174 | Create app-pipeline.yml
+cf8b054 | khalidrehman3174 | Create alb.yml
+6b4e641 | khalidrehman3174 | Create ecr.yml
+15b83d9 | khalidrehman3174 | Create rds.yml
+67fe73f | khalidrehman3174 | Create ecs-cluster.yml
+e1ca6d3 | khalidrehman3174 | Create vpc.yml
+72b2093 | khalidrehman3174 | Delete cloudformation directory
+edb8673 | khalidrehman3174 | Create rds.yml
+1243333 | khalidrehman3174 | Create ecs-cluster.yml
+e904b88 | khalidrehman3174 | Create vpc.yml
+870180e | khalidrehman3174 | Initial commit
+
